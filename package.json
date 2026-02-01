@@ -1,6 +1,6 @@
 {
   "engines": {
-    "node": "22.18.0"
+    "node": "18.20.8"
   },
   "name": "majorjproject",
   "version": "1.0.0",
@@ -13,6 +13,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "18": "^0.0.0",
     "@maptiler/client": "^2.5.1",
     "@maptiler/sdk": "^3.8.0",
     "cloudinary": "^1.41.3",
